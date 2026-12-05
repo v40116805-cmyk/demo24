@@ -1,0 +1,210 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #333;
+}
+
+
+/* Header */
+
+.header {
+    background: linear-gradient(135deg, #e91e63, #ad1457);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.college-name {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.board-title {
+    font-size: 34px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.subtitle {
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+
+/* Main container */
+
+.container {
+    width: 94%;
+    max-width: 1400px;
+    margin: 25px auto;
+}
+
+
+/* Search */
+
+.search-box {
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #f3a6bd;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #e91e63;
+}
+
+
+/* Sections */
+
+.category-section,
+.deadline-section {
+    background: white;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.category-section h2,
+.deadline-section h2 {
+    margin: 0;
+    padding: 16px 20px;
+    background: #fce4ec;
+    color: #ad1457;
+}
+
+
+/* Deadline */
+
+.deadline-section {
+    border: 2px solid #f06292;
+}
+
+.deadline-section h2 {
+    background: #f8bbd0;
+    color: #880e4f;
+}
+
+.deadline {
+    font-weight: bold;
+    color: #d81b60;
+}
+
+
+/* Tables */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #fce4ec;
+    color: #880e4f;
+    padding: 14px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #fff0f5;
+}
+
+
+/* Buttons */
+
+.view-btn {
+    display: inline-block;
+    background: #e91e63;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.view-btn:hover {
+    background: #ad1457;
+}
+
+
+/* No notices */
+
+.no-notices {
+    text-align: center;
+    color: #888;
+    padding: 25px;
+}
+
+
+/* Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background: white;
+    width: 90%;
+    max-width: 600px;
+    margin: 12% auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.close {
+    float: right;
+    font-size: 30px;
+    cursor: pointer;
+    color: #e91e63;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .college-name {
+        font-size: 22px;
+    }
+
+    .board-title {
+        font-size: 25px;
+    }
+
+    th,
+    td {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+}
